@@ -33,6 +33,25 @@ Everything runs locally - no internet connection is needed after the installatio
 Bonus features: automatic data quality report, PDF report generation, advanced interactive filtering (sidebar),
 modular architecture, automatic data type detection, improved error handling.
 
+## Charts produced by the platform
+
+The seven chart types of the Visualization page - Histogram, Bar Chart, Pie Chart, Box Plot, Scatter Plot,
+Line Chart and Correlation Heatmap - drawn from the cleaned survey data (`python generate_sample_charts.py`):
+
+| | |
+|---|---|
+| ![Histogram](docs/sample_charts/01_histogram.png) | ![Bar chart](docs/sample_charts/02_bar_chart.png) |
+| ![Pie chart](docs/sample_charts/03_pie_chart.png) | ![Box plot](docs/sample_charts/04_box_plot.png) |
+| ![Scatter plot](docs/sample_charts/05_scatter_plot.png) | ![Line chart](docs/sample_charts/06_line_chart.png) |
+| ![Correlation heatmap](docs/sample_charts/07_correlation_heatmap.png) | |
+
+Screenshots of the running app go in `docs/screenshots/` (see the checklist in that folder).
+
+## Preprocessing options
+
+Label Encoding, One-Hot Encoding (and multi-hot for multi-select columns), StandardScaler, MinMaxScaler and
+missing-data handling are all configurable in the **Data Preprocessing** page.
+
 ## Project structure
 
 ```
@@ -52,6 +71,7 @@ tests/                      40 automated tests (unit tests + UI smoke tests)
 sample_data/                survey dataset + a new retail dataset for testing
 docs/                       documentation, architecture, answers to the survey questions
 generate_survey_answers.py  creates docs/Survey_Questions_Answers.pdf from the dataset
+generate_sample_charts.py   draws one example of each chart type into docs/sample_charts/
 ```
 
 ## Testing
