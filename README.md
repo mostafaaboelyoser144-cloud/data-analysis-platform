@@ -4,8 +4,9 @@ A dynamic **Streamlit** web application that lets a user upload any CSV or Excel
 explore, clean, analyse, visualise, preprocess and export it - **without changing the source code**.
 
 It was built for the *Stack Overflow Developer Survey 2026* project (data in `sample_data/`), and tested on
-other datasets that were not used during development (`sample_data/new_dataset_retail_sales.csv`, a 100,100-row
-student dataset and Excel files).
+three datasets that were not used during development, all in `sample_data/`: a retail CSV
+(`new_dataset_retail_sales.csv`), an HR CSV with `;` separator and Latin-1 encoding (`new_dataset_hr_semicolon_latin1.csv`)
+and a wine Excel file (`new_dataset_wine.xlsx`). Upload any of them from the sidebar.
 
 ## Quick start
 
@@ -45,7 +46,9 @@ Line Chart and Correlation Heatmap - drawn from the cleaned survey data (`python
 | ![Scatter plot](docs/sample_charts/05_scatter_plot.png) | ![Line chart](docs/sample_charts/06_line_chart.png) |
 | ![Correlation heatmap](docs/sample_charts/07_correlation_heatmap.png) | |
 
-Screenshots of the running app go in `docs/screenshots/` (see the checklist in that folder).
+## Screenshots
+
+Screenshots of the running app are in `docs/screenshots/` (`01_dashboard.png` ... `08_export.png`).
 
 ## Preprocessing options
 
